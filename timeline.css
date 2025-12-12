@@ -1,0 +1,105 @@
+/* General Reset and Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(100deg, rgba(191, 135, 248, 0.8),rgba(146, 153, 248, 0.8));
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 800px;
+    padding: 40px;
+    background-color: rgba(255, 239, 213, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #2C3E50;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+/* Back Button */
+a {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #550057;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+a:hover {
+    background-color: #540067;
+    transform: scale(1.1);
+}
+
+/* Post Styling */
+.post {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    color: #333;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.post h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #028023;
+    margin-bottom: 10px;
+}
+
+.post p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* MAC Status Styling */
+p[style*="color: red"] {
+    font-size: 14px;
+    margin-bottom: 10px;
+    background-color: #ffe6e6;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+p[style*="color: green"] {
+    font-size: 14px;
+    margin-bottom: 10px;
+    background-color: #d3e0f6;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}

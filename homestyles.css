@@ -1,0 +1,145 @@
+/* General Reset and Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, rgba(158, 165, 255, 0.8), rgba(201, 147, 255, 0.8));
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 700px;
+    padding: 40px;
+    background-color: rgba(250, 254, 218, 0.9); 
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #2C3E50;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+.message {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Logout Button */
+.logout {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #5a0135;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.logout:hover {
+    background-color: #680032;
+    transform: scale(1.1);
+}
+
+/* Post Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 8px;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-sizing: border-box;
+    min-height: 150px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+textarea:focus {
+    border-color: #3a016a;
+    outline: none;
+    box-shadow: 0 0 10px rgba(2, 150, 248, 0.3);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #4a005b;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #8701a572;
+    transform: scale(1.05);
+}
+
+/* Button Styling for Links */
+.see-posts {
+    display: inline-block;
+    background-color: #3b0030;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.see-posts:hover {
+    background-color: #adb3fe;
+    transform: scale(1.05);
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+
+a {
+    color: #013253;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #012d4b;
+}
